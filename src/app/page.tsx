@@ -47,11 +47,13 @@ export default function LandingPage() {
           description="Fast, professional drainage solutions for homeowners and businesses. Emergency callouts available. Call for a free quote today."
           tag="24/7 Emergency Support"
           tagIcon={Phone}
+          tagAnimation="slide-up"
           background={{ variant: "plain" }}
           buttons={[
             { text: "Call Now: 07878 116846", href: "tel:07878116846" },
             { text: "Request a Callback", href: "#contact" },
           ]}
+          buttonAnimation="slide-up"
           mediaItems={[
             {
               imageSrc: "http://img.b2bpic.net/free-photo/man-engaged-household-tasks-scenery_23-2151741196.jpg?_wi=1",              imageAlt: "Professional drainage team at work"},
@@ -82,6 +84,7 @@ export default function LandingPage() {
         <FeatureCardTwentyFive
           title="Our Drainage Services"
           description="Comprehensive drainage solutions for residential and commercial properties in Plymouth"
+          animationType="slide-up"
           features={[
             {
               title: "Blocked Drains",              description: "Swift unblocking of residential and commercial drainage systems. We tackle blockages caused by debris, hair, grease, and tree roots.",              icon: Droplets,
@@ -138,7 +141,6 @@ export default function LandingPage() {
               ],
             },
           ]}
-          animationType="slide-up"
           textboxLayout="default"
           useInvertedBackground={true}
         />
@@ -150,6 +152,7 @@ export default function LandingPage() {
           description="Join hundreds of satisfied customers who rely on Plymouth Drainage for professional, reliable service"
           tag="Local Partners"
           tagIcon={Star}
+          tagAnimation="slide-up"
           names={[
             "Local Plymouth Business",            "Community Approved",            "Professional Certified",            "Customer Trusted",            "Quality Assured",            "Local Expert",            "Verified Professional"]}
           textboxLayout="default"
