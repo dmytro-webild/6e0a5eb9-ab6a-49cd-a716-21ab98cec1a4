@@ -36,7 +36,8 @@ export default function LandingPage() {
             { name: "FAQ", id: "faq" },
           ]}
           button={{
-            text: "Call Now: 07878 116846",            href: "tel:07878116846"}}
+            text: "Call Now: 07878 116846",            href: "tel:07878116846"
+          }}
           animateOnLoad={true}
         />
       </div>
@@ -56,11 +57,14 @@ export default function LandingPage() {
           buttonAnimation="slide-up"
           mediaItems={[
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/man-engaged-household-tasks-scenery_23-2151741196.jpg?_wi=1",              imageAlt: "Professional drainage team at work"},
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AUctNOLSJy7GksqDwfCl6zTPHj/uploaded-1772813924894-bqwn3j2m.png",              imageAlt: "Professional drainage team at work"
+            },
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/male-plumber-working-fix-problems-client-s-house_23-2150990730.jpg?_wi=1",              imageAlt: "Drain unblocking service"},
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AUctNOLSJy7GksqDwfCl6zTPHj/uploaded-1772813936862-nh4xkye4.png",              imageAlt: "Drain unblocking service"
+            },
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/full-shot-man-holding-tablet_23-2148751958.jpg?_wi=1",              imageAlt: "CCTV drain inspection"},
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AUctNOLSJy7GksqDwfCl6zTPHj/uploaded-1772813952105-m7lmyzib.png",              imageAlt: "CCTV drain inspection"
+            },
           ]}
           mediaAnimation="slide-up"
         />
@@ -90,54 +94,66 @@ export default function LandingPage() {
               title: "Blocked Drains",              description: "Swift unblocking of residential and commercial drainage systems. We tackle blockages caused by debris, hair, grease, and tree roots.",              icon: Droplets,
               mediaItems: [
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/male-plumber-working-fix-problems-client-s-house_23-2150990730.jpg?_wi=2",                  imageAlt: "Blocked drain service"},
+                  imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AUctNOLSJy7GksqDwfCl6zTPHj/uploaded-1772813848706-s5fhqy09.png",                  imageAlt: "Blocked drain service"
+                },
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/plumbing-professional-doing-his-job_23-2150721538.jpg?_wi=1",                  imageAlt: "Professional drain solution"},
+                  imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AUctNOLSJy7GksqDwfCl6zTPHj/uploaded-1772813348154-l5c8v2o2.jpg",                  imageAlt: "Professional drain solution"
+                },
               ],
             },
             {
               title: "CCTV Drain Inspections",              description: "Advanced camera inspection of your drainage system to identify problems quickly and accurately. Includes full video report.",              icon: Eye,
               mediaItems: [
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/full-shot-man-holding-tablet_23-2148751958.jpg?_wi=2",                  imageAlt: "CCTV drain inspection service"},
+                  imageSrc: "http://img.b2bpic.net/premium-photo/intricate-closeup-camera-inspection-sewer-pipe-detailed-analysis-monitoring_548264-98193.jpg?id=416965626",                  imageAlt: "CCTV drain inspection service"
+                },
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/male-plumber-working-fix-problems-client-s-house_23-2150990730.jpg?_wi=3",                  imageAlt: "Drainage diagnosis"},
+                  imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AUctNOLSJy7GksqDwfCl6zTPHj/uploaded-1772813335053-aiq2616p.png",                  imageAlt: "Drainage diagnosis"
+                },
               ],
             },
             {
               title: "Drain Cleaning",              description: "Professional cleaning and maintenance of drain systems to prevent future blockages and keep everything flowing smoothly.",              icon: Sparkles,
               mediaItems: [
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/plumbing-professional-doing-his-job_23-2150721538.jpg?_wi=2",                  imageAlt: "Drain cleaning service"},
+                  imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AUctNOLSJy7GksqDwfCl6zTPHj/uploaded-1772813861440-yr6c9dhd.png",                  imageAlt: "Drain cleaning service"
+                },
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/male-plumber-working-fix-problems-client-s-house_23-2150990730.jpg?_wi=4",                  imageAlt: "Professional maintenance"},
+                  imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AUctNOLSJy7GksqDwfCl6zTPHj/uploaded-1772813873106-6qq2nqaj.png",                  imageAlt: "Professional maintenance"
+                },
               ],
             },
             {
               title: "Emergency Drainage Callouts",              description: "Available 24/7 for urgent drainage emergencies. Same-day response for blocked toilets, burst pipes, and overflow issues.",              icon: AlertTriangle,
               mediaItems: [
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/brutal-beard-worker-man-suit-construction-worker-safety-orange-helmet-near-steel-pipes-with-tape-measure-hand_627829-11415.jpg?_wi=1",                  imageAlt: "Emergency drainage response"},
+                  imageSrc: "http://img.b2bpic.net/free-photo/brutal-beard-worker-man-suit-construction-worker-safety-orange-helmet-near-steel-pipes-with-tape-measure-hand_627829-11415.jpg?_wi=1",                  imageAlt: "Emergency drainage response"
+                },
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/man-engaged-household-tasks-scenery_23-2151741196.jpg?_wi=2",                  imageAlt: "Emergency team ready"},
+                  imageSrc: "http://img.b2bpic.net/free-photo/man-engaged-household-tasks-scenery_23-2151741196.jpg?_wi=2",                  imageAlt: "Emergency team ready"
+                },
               ],
             },
             {
               title: "Drain Repairs",              description: "Full drain repair and replacement services for damaged, corroded, or misaligned pipes. Proper solutions that last.",              icon: Wrench,
               mediaItems: [
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/plumbing-professional-doing-his-job_23-2150721538.jpg?_wi=3",                  imageAlt: "Drain pipe repair"},
+                  imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AUctNOLSJy7GksqDwfCl6zTPHj/uploaded-1772813894590-lsyapjcc.png",                  imageAlt: "Drain pipe repair"
+                },
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/full-shot-man-holding-tablet_23-2148751958.jpg?_wi=3",                  imageAlt: "Professional repair service"},
+                  imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AUctNOLSJy7GksqDwfCl6zTPHj/uploaded-1772813905539-on5osoaw.png",                  imageAlt: "Professional repair service"
+                },
               ],
             },
             {
               title: "Commercial & Residential",              description: "We service both residential homes and commercial properties. From small apartments to large buildings, we've got you covered.",              icon: Building2,
               mediaItems: [
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/man-engaged-household-tasks-scenery_23-2151741196.jpg?_wi=3",                  imageAlt: "Commercial service team"},
+                  imageSrc: "http://img.b2bpic.net/free-photo/man-engaged-household-tasks-scenery_23-2151741196.jpg?_wi=3",                  imageAlt: "Commercial service team"
+                },
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/brutal-beard-worker-man-suit-construction-worker-safety-orange-helmet-near-steel-pipes-with-tape-measure-hand_627829-11415.jpg?_wi=2",                  imageAlt: "Professional commercial work"},
+                  imageSrc: "http://img.b2bpic.net/free-photo/brutal-beard-worker-man-suit-construction-worker-safety-orange-helmet-near-steel-pipes-with-tape-measure-hand_627829-11415.jpg?_wi=2",                  imageAlt: "Professional commercial work"
+                },
               ],
             },
           ]}
@@ -154,7 +170,8 @@ export default function LandingPage() {
           tagIcon={Star}
           tagAnimation="slide-up"
           names={[
-            "Local Plymouth Business",            "Community Approved",            "Professional Certified",            "Customer Trusted",            "Quality Assured",            "Local Expert",            "Verified Professional"]}
+            "Local Plymouth Business",            "Community Approved",            "Professional Certified",            "Customer Trusted",            "Quality Assured",            "Local Expert",            "Verified Professional"
+          ]}
           textboxLayout="default"
           useInvertedBackground={false}
           speed={40}
@@ -169,22 +186,28 @@ export default function LandingPage() {
           testimonials={[
             {
               id: "1",              name: "Sarah Johnson",              role: "Homeowner",              company: "Plymouth",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/portrait-cheerful-young-hispanic-male-blue-shirt-posing-against-white-wall_181624-44847.jpg",              imageAlt: "Sarah Johnson"},
+              imageSrc: "http://img.b2bpic.net/free-photo/portrait-cheerful-young-hispanic-male-blue-shirt-posing-against-white-wall_181624-44847.jpg",              imageAlt: "Sarah Johnson"
+            },
             {
               id: "2",              name: "Michael Chen",              role: "Property Manager",              company: "Local Building",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/portrait-long-haired-blonde-girl_1398-1553.jpg",              imageAlt: "Michael Chen"},
+              imageSrc: "http://img.b2bpic.net/free-photo/portrait-long-haired-blonde-girl_1398-1553.jpg",              imageAlt: "Michael Chen"
+            },
             {
               id: "3",              name: "Emma Rodriguez",              role: "Business Owner",              company: "Restaurant",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/portrait-young-woman-with-digital-camera_641386-312.jpg",              imageAlt: "Emma Rodriguez"},
+              imageSrc: "http://img.b2bpic.net/free-photo/portrait-young-woman-with-digital-camera_641386-312.jpg",              imageAlt: "Emma Rodriguez"
+            },
             {
               id: "4",              name: "David Williams",              role: "Homeowner",              company: "Plymouth",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/man-shirt-tie-standing_171337-10746.jpg",              imageAlt: "David Williams"},
+              imageSrc: "http://img.b2bpic.net/free-photo/man-shirt-tie-standing_171337-10746.jpg",              imageAlt: "David Williams"
+            },
             {
               id: "5",              name: "Lisa Thompson",              role: "Facilities Manager",              company: "Office Complex",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/vertical-portrait-successful-goodlooking-young-professional-headhunter-female-entrepreneur-office-worker-beige-blazer-look-away-cross-hands-chest-confident-manage-own-business_197531-30576.jpg",              imageAlt: "Lisa Thompson"},
+              imageSrc: "http://img.b2bpic.net/free-photo/vertical-portrait-successful-goodlooking-young-professional-headhunter-female-entrepreneur-office-worker-beige-blazer-look-away-cross-hands-chest-confident-manage-own-business_197531-30576.jpg",              imageAlt: "Lisa Thompson"
+            },
             {
               id: "6",              name: "James Murphy",              role: "Homeowner",              company: "Plymouth",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/concentrated-young-lady-photographer_171337-3511.jpg",              imageAlt: "James Murphy"},
+              imageSrc: "http://img.b2bpic.net/free-photo/concentrated-young-lady-photographer_171337-3511.jpg",              imageAlt: "James Murphy"
+            },
           ]}
           gridVariant="uniform-all-items-equal"
           animationType="slide-up"
@@ -200,17 +223,23 @@ export default function LandingPage() {
           sideDescription="Everything you need to know about our drainage services"
           faqs={[
             {
-              id: "1",              title: "Do you charge for quotations?",              content: "No, all our quotations are completely free. We'll assess your drainage issue and provide a no-obligation quote for the work required."},
+              id: "1",              title: "Do you charge for quotations?",              content: "No, all our quotations are completely free. We'll assess your drainage issue and provide a no-obligation quote for the work required."
+            },
             {
-              id: "2",              title: "How quickly can you respond to emergencies?",              content: "We aim to respond to emergency drainage calls within 30 minutes. Our 24/7 service ensures we're ready to help whenever you need us."},
+              id: "2",              title: "How quickly can you respond to emergencies?",              content: "We aim to respond to emergency drainage calls within 30 minutes. Our 24/7 service ensures we're ready to help whenever you need us."
+            },
             {
-              id: "3",              title: "What areas do you service?",              content: "We cover Plymouth and all surrounding areas. For locations outside our usual service area, please call us on 07878 116846 to discuss."},
+              id: "3",              title: "What areas do you service?",              content: "We cover Plymouth and all surrounding areas. For locations outside our usual service area, please call us on 07878 116846 to discuss."
+            },
             {
-              id: "4",              title: "Do you offer guarantees on your work?",              content: "Yes, we stand behind our work with comprehensive guarantees. All repairs and installations are fully guaranteed for your peace of mind."},
+              id: "4",              title: "Do you offer guarantees on your work?",              content: "Yes, we stand behind our work with comprehensive guarantees. All repairs and installations are fully guaranteed for your peace of mind."
+            },
             {
-              id: "5",              title: "How much do your services cost?",              content: "Prices vary depending on the specific job and what's required. We always provide free quotes so you know the cost before work begins. Call us today to discuss your needs."},
+              id: "5",              title: "How much do your services cost?",              content: "Prices vary depending on the specific job and what's required. We always provide free quotes so you know the cost before work begins. Call us today to discuss your needs."
+            },
             {
-              id: "6",              title: "Can you fix drains without digging?",              content: "Many issues can be resolved without excavation using our advanced CCTV inspection and drain clearing techniques. We'll advise the best approach for your situation."},
+              id: "6",              title: "Can you fix drains without digging?",              content: "Many issues can be resolved without excavation using our advanced CCTV inspection and drain clearing techniques. We'll advise the best approach for your situation."
+            },
           ]}
           faqsAnimation="slide-up"
           textPosition="left"
