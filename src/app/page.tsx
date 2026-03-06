@@ -117,9 +117,9 @@ export default function LandingPage() {
               title: "Emergency Drainage Callouts",              description: "Available 24/7 for urgent drainage emergencies. Same-day response for blocked toilets, burst pipes, and overflow issues.",              icon: AlertTriangle,
               mediaItems: [
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/brutal-beard-worker-man-suit-construction-worker-safety-orange-helmet-near-steel-pipes-with-tape-measure-hand_627829-11415.jpg?_wi=1",                  imageAlt: "Emergency drainage response"},
+                  imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AUctNOLSJy7GksqDwfCl6zTPHj/uploaded-1772815076295-d0dkfihu.png",                  imageAlt: "Emergency drainage response"},
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/man-engaged-household-tasks-scenery_23-2151741196.jpg?_wi=2",                  imageAlt: "Emergency team ready"},
+                  imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AUctNOLSJy7GksqDwfCl6zTPHj/uploaded-1772815234416-5aevkpix.jpg",                  imageAlt: "Emergency team ready"},
               ],
             },
             {
