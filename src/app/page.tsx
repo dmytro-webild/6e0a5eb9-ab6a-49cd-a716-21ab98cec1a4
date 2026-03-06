@@ -108,9 +108,9 @@ export default function LandingPage() {
               title: "Drain Cleaning",              description: "Professional cleaning and maintenance of drain systems to prevent future blockages and keep everything flowing smoothly.",              icon: Sparkles,
               mediaItems: [
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/plumbing-professional-doing-his-job_23-2150721538.jpg?_wi=2",                  imageAlt: "Drain cleaning service"},
+                  imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AUctNOLSJy7GksqDwfCl6zTPHj/uploaded-1772815511876-csb121vp.png",                  imageAlt: "Drain cleaning service"},
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/male-plumber-working-fix-problems-client-s-house_23-2150990730.jpg?_wi=4",                  imageAlt: "Professional maintenance"},
+                  imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AUctNOLSJy7GksqDwfCl6zTPHj/uploaded-1772815515071-n0bf9v9b.png",                  imageAlt: "Professional maintenance"},
               ],
             },
             {
