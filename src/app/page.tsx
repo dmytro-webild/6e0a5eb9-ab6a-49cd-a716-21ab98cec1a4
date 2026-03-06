@@ -126,9 +126,9 @@ export default function LandingPage() {
               title: "Drain Repairs",              description: "Full drain repair and replacement services for damaged, corroded, or misaligned pipes. Proper solutions that last.",              icon: Wrench,
               mediaItems: [
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/plumbing-professional-doing-his-job_23-2150721538.jpg?_wi=3",                  imageAlt: "Drain pipe repair"},
+                  imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AUctNOLSJy7GksqDwfCl6zTPHj/uploaded-1772815537588-9sordi2q.png",                  imageAlt: "Drain pipe repair"},
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/full-shot-man-holding-tablet_23-2148751958.jpg?_wi=3",                  imageAlt: "Professional repair service"},
+                  imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AUctNOLSJy7GksqDwfCl6zTPHj/uploaded-1772815542245-ovz2xtxm.png",                  imageAlt: "Professional repair service"},
               ],
             },
             {
