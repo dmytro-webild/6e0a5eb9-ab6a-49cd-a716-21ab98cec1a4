@@ -57,13 +57,13 @@ export default function LandingPage() {
           buttonAnimation="slide-up"
           mediaItems={[
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/man-engaged-household-tasks-scenery_23-2151741196.jpg?_wi=1",              imageAlt: "Professional drainage team at work"
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AUctNOLSJy7GksqDwfCl6zTPHj/uploaded-1772813924894-bqwn3j2m.png",              imageAlt: "Professional drainage team at work"
             },
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/male-plumber-working-fix-problems-client-s-house_23-2150990730.jpg?_wi=1",              imageAlt: "Drain unblocking service"
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AUctNOLSJy7GksqDwfCl6zTPHj/uploaded-1772813936862-nh4xkye4.png",              imageAlt: "Drain unblocking service"
             },
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/full-shot-man-holding-tablet_23-2148751958.jpg?_wi=1",              imageAlt: "CCTV drain inspection"
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AUctNOLSJy7GksqDwfCl6zTPHj/uploaded-1772813952105-m7lmyzib.png",              imageAlt: "CCTV drain inspection"
             },
           ]}
           mediaAnimation="slide-up"
@@ -94,10 +94,10 @@ export default function LandingPage() {
               title: "Blocked Drains",              description: "Swift unblocking of residential and commercial drainage systems. We tackle blockages caused by debris, hair, grease, and tree roots.",              icon: Droplets,
               mediaItems: [
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/male-plumber-working-fix-problems-client-s-house_23-2150990730.jpg?_wi=2",                  imageAlt: "Blocked drain service"
+                  imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AUctNOLSJy7GksqDwfCl6zTPHj/uploaded-1772813848706-s5fhqy09.png",                  imageAlt: "Blocked drain service"
                 },
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/plumbing-professional-doing-his-job_23-2150721538.jpg?_wi=1",                  imageAlt: "Professional drain solution"
+                  imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AUctNOLSJy7GksqDwfCl6zTPHj/uploaded-1772813348154-l5c8v2o2.jpg",                  imageAlt: "Professional drain solution"
                 },
               ],
             },
@@ -105,10 +105,10 @@ export default function LandingPage() {
               title: "CCTV Drain Inspections",              description: "Advanced camera inspection of your drainage system to identify problems quickly and accurately. Includes full video report.",              icon: Eye,
               mediaItems: [
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/full-shot-man-holding-tablet_23-2148751958.jpg?_wi=2",                  imageAlt: "CCTV drain inspection service"
+                  imageSrc: "http://img.b2bpic.net/premium-photo/intricate-closeup-camera-inspection-sewer-pipe-detailed-analysis-monitoring_548264-98193.jpg?id=416965626",                  imageAlt: "CCTV drain inspection service"
                 },
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/male-plumber-working-fix-problems-client-s-house_23-2150990730.jpg?_wi=3",                  imageAlt: "Drainage diagnosis"
+                  imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AUctNOLSJy7GksqDwfCl6zTPHj/uploaded-1772813335053-aiq2616p.png",                  imageAlt: "Drainage diagnosis"
                 },
               ],
             },
@@ -116,10 +116,10 @@ export default function LandingPage() {
               title: "Drain Cleaning",              description: "Professional cleaning and maintenance of drain systems to prevent future blockages and keep everything flowing smoothly.",              icon: Sparkles,
               mediaItems: [
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/plumbing-professional-doing-his-job_23-2150721538.jpg?_wi=2",                  imageAlt: "Drain cleaning service"
+                  imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AUctNOLSJy7GksqDwfCl6zTPHj/uploaded-1772813861440-yr6c9dhd.png",                  imageAlt: "Drain cleaning service"
                 },
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/male-plumber-working-fix-problems-client-s-house_23-2150990730.jpg?_wi=4",                  imageAlt: "Professional maintenance"
+                  imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AUctNOLSJy7GksqDwfCl6zTPHj/uploaded-1772813873106-6qq2nqaj.png",                  imageAlt: "Professional maintenance"
                 },
               ],
             },
@@ -138,10 +138,10 @@ export default function LandingPage() {
               title: "Drain Repairs",              description: "Full drain repair and replacement services for damaged, corroded, or misaligned pipes. Proper solutions that last.",              icon: Wrench,
               mediaItems: [
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/plumbing-professional-doing-his-job_23-2150721538.jpg?_wi=3",                  imageAlt: "Drain pipe repair"
+                  imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AUctNOLSJy7GksqDwfCl6zTPHj/uploaded-1772813894590-lsyapjcc.png",                  imageAlt: "Drain pipe repair"
                 },
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/full-shot-man-holding-tablet_23-2148751958.jpg?_wi=3",                  imageAlt: "Professional repair service"
+                  imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AUctNOLSJy7GksqDwfCl6zTPHj/uploaded-1772813905539-on5osoaw.png",                  imageAlt: "Professional repair service"
                 },
               ],
             },
