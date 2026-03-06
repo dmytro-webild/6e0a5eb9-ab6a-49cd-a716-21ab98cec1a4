@@ -54,11 +54,11 @@ export default function LandingPage() {
           ]}
           mediaItems={[
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/man-engaged-household-tasks-scenery_23-2151741196.jpg",              imageAlt: "Professional drainage team at work"},
+              imageSrc: "http://img.b2bpic.net/free-photo/man-engaged-household-tasks-scenery_23-2151741196.jpg?_wi=1",              imageAlt: "Professional drainage team at work"},
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/male-plumber-working-fix-problems-client-s-house_23-2150990730.jpg",              imageAlt: "Drain unblocking service"},
+              imageSrc: "http://img.b2bpic.net/free-photo/male-plumber-working-fix-problems-client-s-house_23-2150990730.jpg?_wi=1",              imageAlt: "Drain unblocking service"},
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/full-shot-man-holding-tablet_23-2148751958.jpg",              imageAlt: "CCTV drain inspection"},
+              imageSrc: "http://img.b2bpic.net/free-photo/full-shot-man-holding-tablet_23-2148751958.jpg?_wi=1",              imageAlt: "CCTV drain inspection"},
           ]}
           mediaAnimation="slide-up"
         />
@@ -87,54 +87,54 @@ export default function LandingPage() {
               title: "Blocked Drains",              description: "Swift unblocking of residential and commercial drainage systems. We tackle blockages caused by debris, hair, grease, and tree roots.",              icon: Droplets,
               mediaItems: [
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/male-plumber-working-fix-problems-client-s-house_23-2150990730.jpg",                  imageAlt: "Blocked drain service"},
+                  imageSrc: "http://img.b2bpic.net/free-photo/male-plumber-working-fix-problems-client-s-house_23-2150990730.jpg?_wi=2",                  imageAlt: "Blocked drain service"},
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/plumbing-professional-doing-his-job_23-2150721538.jpg",                  imageAlt: "Professional drain solution"},
+                  imageSrc: "http://img.b2bpic.net/free-photo/plumbing-professional-doing-his-job_23-2150721538.jpg?_wi=1",                  imageAlt: "Professional drain solution"},
               ],
             },
             {
               title: "CCTV Drain Inspections",              description: "Advanced camera inspection of your drainage system to identify problems quickly and accurately. Includes full video report.",              icon: Eye,
               mediaItems: [
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/full-shot-man-holding-tablet_23-2148751958.jpg",                  imageAlt: "CCTV drain inspection service"},
+                  imageSrc: "http://img.b2bpic.net/free-photo/full-shot-man-holding-tablet_23-2148751958.jpg?_wi=2",                  imageAlt: "CCTV drain inspection service"},
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/male-plumber-working-fix-problems-client-s-house_23-2150990730.jpg",                  imageAlt: "Drainage diagnosis"},
+                  imageSrc: "http://img.b2bpic.net/free-photo/male-plumber-working-fix-problems-client-s-house_23-2150990730.jpg?_wi=3",                  imageAlt: "Drainage diagnosis"},
               ],
             },
             {
               title: "Drain Cleaning",              description: "Professional cleaning and maintenance of drain systems to prevent future blockages and keep everything flowing smoothly.",              icon: Sparkles,
               mediaItems: [
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/plumbing-professional-doing-his-job_23-2150721538.jpg",                  imageAlt: "Drain cleaning service"},
+                  imageSrc: "http://img.b2bpic.net/free-photo/plumbing-professional-doing-his-job_23-2150721538.jpg?_wi=2",                  imageAlt: "Drain cleaning service"},
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/male-plumber-working-fix-problems-client-s-house_23-2150990730.jpg",                  imageAlt: "Professional maintenance"},
+                  imageSrc: "http://img.b2bpic.net/free-photo/male-plumber-working-fix-problems-client-s-house_23-2150990730.jpg?_wi=4",                  imageAlt: "Professional maintenance"},
               ],
             },
             {
               title: "Emergency Drainage Callouts",              description: "Available 24/7 for urgent drainage emergencies. Same-day response for blocked toilets, burst pipes, and overflow issues.",              icon: AlertTriangle,
               mediaItems: [
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/brutal-beard-worker-man-suit-construction-worker-safety-orange-helmet-near-steel-pipes-with-tape-measure-hand_627829-11415.jpg",                  imageAlt: "Emergency drainage response"},
+                  imageSrc: "http://img.b2bpic.net/free-photo/brutal-beard-worker-man-suit-construction-worker-safety-orange-helmet-near-steel-pipes-with-tape-measure-hand_627829-11415.jpg?_wi=1",                  imageAlt: "Emergency drainage response"},
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/man-engaged-household-tasks-scenery_23-2151741196.jpg",                  imageAlt: "Emergency team ready"},
+                  imageSrc: "http://img.b2bpic.net/free-photo/man-engaged-household-tasks-scenery_23-2151741196.jpg?_wi=2",                  imageAlt: "Emergency team ready"},
               ],
             },
             {
               title: "Drain Repairs",              description: "Full drain repair and replacement services for damaged, corroded, or misaligned pipes. Proper solutions that last.",              icon: Wrench,
               mediaItems: [
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/plumbing-professional-doing-his-job_23-2150721538.jpg",                  imageAlt: "Drain pipe repair"},
+                  imageSrc: "http://img.b2bpic.net/free-photo/plumbing-professional-doing-his-job_23-2150721538.jpg?_wi=3",                  imageAlt: "Drain pipe repair"},
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/full-shot-man-holding-tablet_23-2148751958.jpg",                  imageAlt: "Professional repair service"},
+                  imageSrc: "http://img.b2bpic.net/free-photo/full-shot-man-holding-tablet_23-2148751958.jpg?_wi=3",                  imageAlt: "Professional repair service"},
               ],
             },
             {
               title: "Commercial & Residential",              description: "We service both residential homes and commercial properties. From small apartments to large buildings, we've got you covered.",              icon: Building2,
               mediaItems: [
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/man-engaged-household-tasks-scenery_23-2151741196.jpg",                  imageAlt: "Commercial service team"},
+                  imageSrc: "http://img.b2bpic.net/free-photo/man-engaged-household-tasks-scenery_23-2151741196.jpg?_wi=3",                  imageAlt: "Commercial service team"},
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/brutal-beard-worker-man-suit-construction-worker-safety-orange-helmet-near-steel-pipes-with-tape-measure-hand_627829-11415.jpg",                  imageAlt: "Professional commercial work"},
+                  imageSrc: "http://img.b2bpic.net/free-photo/brutal-beard-worker-man-suit-construction-worker-safety-orange-helmet-near-steel-pipes-with-tape-measure-hand_627829-11415.jpg?_wi=2",                  imageAlt: "Professional commercial work"},
               ],
             },
           ]}
